@@ -54,17 +54,6 @@ Feedback and suggestions are welcome.
 
 ## Developed by
 
-Designed and developed by
-
-**Dr. Manu Kumar Shetty**
-
-**Professor of Pharmacology**
-
-**Maulana Azad Medical College, New Delhi**
-
-with assistance from generative AI tools
-
-[LinkedIn profile](https://www.linkedin.com/in/manukumarshetty/)
 
 ## Source files
 
